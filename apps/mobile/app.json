@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Family Vault",
+    "slug": "family-vault",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.familyvault.app"
+    },
+    "android": {
+      "package": "com.familyvault.app"
+    }
+  }
+}
